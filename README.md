@@ -1,6 +1,6 @@
 # Pouch for macOS
 
-Save approved media to a local library or import existing files from Finder. Pouch runs on macOS 13 and later on Apple silicon and Intel Macs.
+Import files from Finder and organize, play, or edit them in your local library. Web downloads use a curated catalog of approved media. The initial catalog is empty. Pouch runs on macOS 13 and later on Apple silicon and Intel Macs.
 
 Open the disk image and drag Pouch into Applications.
 
