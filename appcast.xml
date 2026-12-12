@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Pouch</title>
+    <link>https://pouch.chuongle.dev/</link>
+    <language>en</language>
+    <item>
+      <title>Version 1.0.2</title>
+      <pubDate>Sat, 12 Dec 2026 14:30:32 +0000</pubDate>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://pouch.chuongle.dev/changelog</sparkle:releaseNotesLink>
+      <enclosure
+        url="https://github.com/onstonboy/pouch-dl/releases/download/v1.0.2/Pouch.dmg"
+        length="88282825"
+        type="application/octet-stream"
+        sparkle:edSignature="mvu6jjZEQlE2lDxB024BINPLpmDIjRzU/YDwAtiH73XNiqcZBdAWeQAVu9szzDqbmmqi3X2CT3rCpDHf++EvBQ=="/>
+    </item>
+  </channel>
+</rss>
