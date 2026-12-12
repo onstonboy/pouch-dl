@@ -4,7 +4,7 @@ CDev provides Pouch for macOS. This notice describes the desktop app and supplem
 
 ## Media and files
 
-Pouch processes local file imports on your Mac. The app keeps copies of imported media, downloads, collections, and playback history in its local Application Support folder. Pouch connects to a media server when you request an approved download. Exporting a file, sharing it through the macOS share menu, or saving it to Photos passes that copy to the destination you choose.
+Pouch processes local file imports on your Mac. The app keeps copies of imported media, downloads, collections, and playback history in its local Application Support folder. Pouch connects to a media server when you request a download. It also fetches a public macOS site-policy file so restrictions can be updated. Exporting a file, sharing it through the macOS share menu, or saving it to Photos passes that copy to the destination you choose.
 
 ## Payments and license checks
 

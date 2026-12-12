@@ -1,6 +1,6 @@
 # Pouch for macOS
 
-Import files from Finder and organize, play, or edit them in your local library. Web downloads use a curated catalog of approved media. The initial catalog is empty. Pouch runs on macOS 13 and later on Apple silicon and Intel Macs.
+Import files from Finder and organize, play, or edit them in your local library. Download from web sources supported by Pouch. The [macOS site policy](macos-site-policy.json) lists any blocked domains. Pouch runs on macOS 13 and later on Apple silicon and Intel Macs.
 
 Open the disk image and drag Pouch into Applications.
 

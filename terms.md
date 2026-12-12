@@ -4,7 +4,7 @@ These terms apply to Pouch for macOS from CDev and supplement the [Pouch Terms o
 
 ## Using Pouch
 
-You may use Pouch on your Macs for personal or internal business purposes. Download media only when you have permission to save it. The network download catalog is limited to approved media. You are responsible for the files and copies you choose to share or export.
+You may use Pouch on your Macs for personal or internal business purposes. Download media only when you have permission to save it. Pouch may restrict downloads from sites listed in its current macOS site policy. You are responsible for the files and copies you choose to share or export.
 
 ## Pouch Pro
 
