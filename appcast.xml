@@ -5,17 +5,17 @@
     <link>https://pouch.chuongle.dev/</link>
     <language>en</language>
     <item>
-      <title>Version 1.1.0</title>
-      <pubDate>Sat, 12 Dec 2026 15:27:00 +0000</pubDate>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-      <sparkle:version>4</sparkle:version>
+      <title>Version 1.2.0</title>
+      <pubDate>Sun, 13 Dec 2026 00:31:00 +0000</pubDate>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:version>5</sparkle:version>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <sparkle:releaseNotesLink>https://pouch.chuongle.dev/changelog</sparkle:releaseNotesLink>
       <enclosure
-        url="https://github.com/onstonboy/pouch-dl/releases/download/v1.1.0/Pouch.dmg"
-        length="88218741"
+        url="https://github.com/onstonboy/pouch-dl/releases/download/v1.2.0/Pouch.dmg"
+        length="88219614"
         type="application/octet-stream"
-        sparkle:edSignature="yoCJWIz/oR4uHjUd753QyN8cPLuVtD/14WCyuOrYBA1mMYF0ErOqH6WmIIxAQCWslCfttsUiuEpANIR5XtKfCQ=="/>
+        sparkle:edSignature="0tdQ/q0y1e3TsqoHJZ79xzyeLsq2mpt+Q6YSaDuFw3cdc5q7hAGdGGQn97c6060/3PdGcwXhGR25vcalV1HrAg=="/>
     </item>
   </channel>
 </rss>
